@@ -8,3 +8,15 @@ Much of the original code and assets are taken from the excellent project by Gra
 Graham however, rendered the frames from Doom using only HTML and CSS by turning groups of pixels into CSS gradients, which is impressive, but not very practical. Here, I took his code and modified it to instead render the frames more directly onto the canvas.
 
 ![DoomWasm Screenshot](thumbnail.png)
+
+## Running DoomWasm
+To run DoomWasm locally, make sure you have Python and Flask installed. You can install Flask using pip:
+
+```bash
+pip install -r requirements.txt
+```
+
+Then, run the server: 
+```bash
+python server.py
+```
