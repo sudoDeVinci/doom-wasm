@@ -1,0 +1,27 @@
+.container {
+    all: unset !important;
+    display: flex;
+}
+
+.big-holder {
+    all: unset !important;
+    position: relative;
+    width: 75%; /* Allow it to resize based on parent/container */
+    height: calc(75% * 10 / 16); /* Maintain 16:10 aspect ratio */
+}
+
+#screen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 1; /* Make the canvas visible */
+    image-rendering: pixelated; /* Keep pixels sharp when scaled */
+}
+
+/* Media query for screen width less than 700px */
+@media (max-width: 1024px) {
+    .big-holder {
+        width: 94vw; /* 90% of viewport width */
+        height: calc(94vw * 10 / 16); /* Maintain 16:10 aspect ratio */
+    }
+}
